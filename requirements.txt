@@ -1,0 +1,22 @@
+# ==============================
+# Backend Dependencies (Python)
+# ==============================
+Flask
+Flask-Cors
+Werkzeug
+pandas
+numpy
+joblib
+scikit-learn
+xgboost
+python-dateutil
+
+# ==============================
+# Frontend Dependencies (React / JS)
+# ==============================
+react
+react-dom
+react-scripts
+shadcn-ui
+@headlessui/react
+@heroicons/react
